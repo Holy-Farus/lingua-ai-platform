@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env (важно!)
+.env
+.env.local
+.env.production
+# Project task lists
+СПИСОК ЗАДАЧ БЭКЭНД.md
+Финальный_групповой_проект,_инструкция.md
+"\320\241\320\237\320\230\320\241\320\236\320\232 \320\227\320\220\320\224\320\220\320\247\302\240\320\244\320\240\320\236\320\235\320\242\320\225\320\235\320\224.md"
+СПИСОК*.md
+Финальный_групповой_проект_инструкция.md
